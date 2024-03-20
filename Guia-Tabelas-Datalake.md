@@ -1,11 +1,11 @@
-#GUIA Banco de dados CRM
+# GUIA Banco de dados CRM
 
-##Nomenclatura das tabelas:
-> '_estatica' Tabelas sem geração de historico
-> '_crm' Tabelas de origem do Dynamics CRM
-> '_rm' Tabelas com origem do RM
-> '_operacoes' Tabelas com destino ao time de operações
-> 'VW_' Destinado a distinção de views e tabelas
+## Nomenclatura das tabelas:
+> '_estatica' Tabelas sem geração de historico  
+> '_crm' Tabelas de origem do Dynamics CRM   
+> '_rm' Tabelas com origem do RM  
+> '_operacoes' Tabelas com destino ao time de operações  
+> 'VW_' Destinado a distinção de views e tabelas  
 
 ## Tabelas de Gestão e Análise de Dados no CRM Bernoulli
 
